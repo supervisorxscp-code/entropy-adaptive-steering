@@ -1,0 +1,21 @@
+{
+  "title": "Entropy-Gated Adaptive Activation Steering for Hallucination Mitigation in Small Language Models",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "We introduce Entropy-Gated Adaptive Activation Steering, a tuning-free inference-time mechanism that modulates residual stream steering intensity using empirically calibrated Shannon Entropy. Evaluated on Qwen2.5-0.5B-Instruct and Gemma-3-1B-IT with TruthfulQA, our method improves factual accuracy while reducing KL distributional distortion.",
+  "creators": [
+    {
+      "name": "NoviMech Research",
+      "affiliation": "NoviMech — Mechanistic Interpretability & Edge AI Alignment Lab"
+    }
+  ],
+  "keywords": [
+    "Mechanistic Interpretability",
+    "Activation Steering",
+    "Hallucination Mitigation",
+    "Small Language Models",
+    "Shannon Entropy",
+    "TruthfulQA"
+  ],
+  "license": "CC-BY-4.0"
+}
